@@ -1,0 +1,21 @@
+# Ignorar ambiente virtual
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store
+
+# Modelos HuggingFace
+cache/
+huggingface/
